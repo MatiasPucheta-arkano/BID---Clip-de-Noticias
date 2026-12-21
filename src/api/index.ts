@@ -1,0 +1,10 @@
+export { countriesRepo } from './repositories/countries.repository';
+export { sourcesRepo } from './repositories/sources.repository';
+export { usersRepo } from './repositories/users.repository';
+export { groupsRepo } from './repositories/groups.repository';
+export { membersRepo } from './repositories/members.repository';
+export { criteriaRepo } from './repositories/criteria.repository';
+export { newsRepo } from './repositories/news.repository';
+export { analysisRepo } from './repositories/analysis.repository';
+export { reportsRepo } from './repositories/reports.repository';
+export { executionsRepo } from './repositories/executions.repository';

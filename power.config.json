@@ -1,0 +1,96 @@
+{
+  "version": "1.0",
+  "appDisplayName": "Clip de noticias",
+  "region": "prod",
+  "appType": "CodeApp",
+  "environmentId": "1e68f149-cfef-e3eb-ac18-c43dbdb36319",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "fuenteweb": {
+          "entitySetName": "cr1dc_fuentewebs",
+          "logicalName": "cr1dc_fuenteweb",
+          "isHidden": false
+        },
+        "pa_ses": {
+          "entitySetName": "cr1dc_countries",
+          "logicalName": "cr1dc_country",
+          "isHidden": false
+        },
+        "usuariosdelaaplicaci_n": {
+          "entitySetName": "cr1dc_applicationusers",
+          "logicalName": "cr1dc_applicationuser",
+          "isHidden": false
+        },
+        "fuentes": {
+          "entitySetName": "cr1dc_sources",
+          "logicalName": "cr1dc_source",
+          "isHidden": false
+        },
+        "grupos": {
+          "entitySetName": "cr1dc_groups",
+          "logicalName": "cr1dc_group",
+          "isHidden": false
+        },
+        "miembrosdegrupo": {
+          "entitySetName": "cr1dc_groupmembers",
+          "logicalName": "cr1dc_groupmember",
+          "isHidden": false
+        },
+        "criteriosdean_lisis": {
+          "entitySetName": "cr1dc_analysiscriterias",
+          "logicalName": "cr1dc_analysiscriteria",
+          "isHidden": false
+        },
+        "noticias": {
+          "entitySetName": "cr1dc_newses",
+          "logicalName": "cr1dc_news",
+          "isHidden": false
+        },
+        "mediosdenoticia": {
+          "entitySetName": "cr1dc_newssources",
+          "logicalName": "cr1dc_newssource",
+          "isHidden": false
+        },
+        "ejecuciones": {
+          "entitySetName": "cr1dc_executions",
+          "logicalName": "cr1dc_execution",
+          "isHidden": false
+        },
+        "an_lisisdenoticias": {
+          "entitySetName": "cr1dc_newsanalysises",
+          "logicalName": "cr1dc_newsanalysis",
+          "isHidden": false
+        },
+        "reportes": {
+          "entitySetName": "cr1dc_reports",
+          "logicalName": "cr1dc_report",
+          "isHidden": false
+        },
+        "noticiasdelreporte": {
+          "entitySetName": "cr1dc_reportnewses",
+          "logicalName": "cr1dc_reportnews",
+          "isHidden": false
+        },
+        "distribuciones": {
+          "entitySetName": "cr1dc_distributions",
+          "logicalName": "cr1dc_distribution",
+          "isHidden": false
+        },
+        "logsdeproceso": {
+          "entitySetName": "cr1dc_processlogs",
+          "logicalName": "cr1dc_processlog",
+          "isHidden": false
+        }
+      },
+      "environmentVariableName": ""
+    }
+  },
+  "appId": "09f323f6-08b0-4c91-b6ca-a75d04a413e0"
+}
